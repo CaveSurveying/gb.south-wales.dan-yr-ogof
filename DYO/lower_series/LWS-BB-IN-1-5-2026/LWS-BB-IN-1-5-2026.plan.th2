@@ -1,6 +1,6 @@
 encoding  utf-8
 ##XTHERION## xth_me_area_adjust -4301.2285 -4773.6694 600.4409400000004 1545.3229200000005
-##XTHERION## xth_me_area_zoom_to 100
+##XTHERION## xth_me_area_zoom_to 50
 ##XTHERION## xth_me_image_insert {-1265.4499999999998 1 1.0} {-1445.75 13} LWS-BB-IN-1-5-2026.plan.xvi 0 {}
 
 
@@ -58,9 +58,9 @@ point -2172.7834 -2957.384 station -name 24
 
 point -2505.0493 -3167.7861 station -name 25
 
-point -22.177279999999996 -38.80732999999999 label -text "stn1 = stn4 from previous " -scale xs
+point -22.177279999999996 -38.80732999999999 label -text "stn1 = stn4 from previous " -scale xs -visibility off
 
-point -271.5572 -234.78561 label -text "climb rigged on handline<br>tied around natural" -scale xs
+point -271.5572 -234.78561 label -text "climb rigged on handline<br>tied around natural" -scale xs -visibility off
 
 line ceiling-step -reverse on
   -2159.5 -2965.5
