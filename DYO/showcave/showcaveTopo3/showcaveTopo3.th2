@@ -371,27 +371,27 @@ area water
   l13-4149-511
 endarea
 
-line border -subtype invisible
+line border
   3401.0 462.0
   3372.5 415.0
 endline
 
-line border -subtype invisible
+line border
   3411.5 457.0
   3382.0 406.5
 endline
 
-line border -subtype invisible
+line border
   3421.0 452.5
   3394.5 403.5
 endline
 
-line border -subtype invisible
+line border
   3428.5 443.5
   3405.0 403.5
 endline
 
-line border -subtype invisible
+line border
   3437.5 434.5
   3413.0 394.0
 endline
@@ -399,7 +399,7 @@ endline
 line border -subtype invisible
 endline
 
-line border -subtype invisible
+line border
   4022.5 802.5
   4011.5 761.0
   4022.5 752.5
@@ -410,7 +410,7 @@ line border -subtype invisible
   4067.5 786.0
 endline
 
-line border -close on -subtype invisible
+line border -close on
   4010.0 806.5
   4003.0 769.0
   4059.0 722.0
@@ -635,6 +635,7 @@ point 4195.94204725 418.38669291 station -name 4.12
 
 point 4297.64204725 357.87669291 station -name 4.5
 
+  point 4054.3 558.9 pillar
 endscrap
 
 
